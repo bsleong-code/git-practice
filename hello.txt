@@ -1,1 +1,3 @@
 ﻿Hello, this is my first Git project!
+
+I'm adding 2nd line. How do you do?
